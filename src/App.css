@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.app {
+  padding: 40px;
+}
+
+.heading {
+  font-size: 42px;
+  margin-bottom: 30px;
+  color: #ff4d6d;
+}
+
+.movie-container {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 260px;
+  background: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card-content h2 {
+  margin-bottom: 10px;
+  color: white;
+}
+
+.card-content p {
+  color: #cbd5e1;
+  margin-bottom: 6px;
+}
+
+.card-content span {
+  color: #ffd60a;
+  font-weight: bold;
+}
+
+.card-content button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-content button:hover {
+  background: #ff1744;
+}
